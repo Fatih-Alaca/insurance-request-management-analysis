@@ -79,4 +79,4 @@ python analysis/run_tys_step2_h1.py
 ## Author
 
 **Fatih Sami Alaca** — MIS graduate, data & BI analyst.
-[LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) | fatihsamialaca@gmail.com
+[LinkedIn](https://www.linkedin.com/in/fatih-sami-alaca-bba448253/) | fatihsamialaca@gmail.com
